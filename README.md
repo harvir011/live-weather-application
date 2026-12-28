@@ -57,7 +57,7 @@ git clone https://github.com/your-username/live-weather-app.git
 cd live-weather-app
 ```
 
-3. Install dependencies
+3. Install the dependencies
 
 ```bash
 npm install
@@ -98,9 +98,10 @@ http://localhost:3000
 
 ## 🤝 Contributing
 
-Contributions are welcome! Feel free to fork this repository and submit a pull request.
+Contributions are welcome ! Feel free to fork this repository and submit a pull request.
 
 Made with ❤️ using Node.js and Express.
 
 **CHECK THE APPLICATION HERE::**
+
 https://live-weather-application-wine.vercel.app/
